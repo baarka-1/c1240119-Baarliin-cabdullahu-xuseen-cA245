@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Notes</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #e0f2fe, #f0f9ff);
+      color: #1e293b;
+    }
+
+    header {
+      background: #0f172a;
+      color: #fff;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 24px;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      color: #e5e7eb;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 14px;
+      padding-bottom: 3px;
+    }
+
+    nav a:hover,
+    nav a.active {
+      color: #38bdf8;
+      border-bottom: 2px solid #38bdf8;
+    }
+
+    main {
+      padding: 40px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .notes h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 28px;
+      color: #0f172a;
+    }
+
+    .note-card {
+      background: #ffffff;
+      padding: 25px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .note-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+    }
+
+    .note-card h3 {
+      margin-bottom: 10px;
+      color: #0284c7;
+      font-size: 20px;
+    }
+
+    .note-card p {
+      line-height: 1.7;
+      font-size: 15px;
+      color: #334155;
+    }
+
+    footer {
+      background: #0f172a;
+      color: #cbd5f5;
+      text-align: center;
+      padding: 12px;
+      margin-top: 40px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Smart Notes</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="note.html" class="active">Notes</a>
+      <a href="validation.html">Validation</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="notes">
+      <h2>Note Taking & Its Benefits</h2>
+
+      <div class="note-card">
+        <h3>What is Note Taking?</h3>
+        <p>
+          Note taking is the process of writing down important information from lectures,
+          books, or meetings. It helps in organizing ideas, remembering key points, and
+          preparing for exams or projects. Note taking can be done by hand or digitally.
+        </p>
+      </div>
+
+      <div class="note-card">
+        <h3>Benefits of Note Taking</h3>
+        <p>
+          1. <strong>Improves Memory:</strong> Writing information helps you remember it longer.<br>
+          2. <strong>Enhances Understanding:</strong> Organizing ideas makes concepts easier to grasp.<br>
+          3. <strong>Increases Focus:</strong> Taking notes keeps you attentive during lectures or reading.<br>
+          4. <strong>Efficient Revision:</strong> Notes are a quick way to revise before exams or meetings.<br>
+          5. <strong>Boosts Productivity:</strong> Clear notes help you plan tasks and manage information better.
+        </p>
+      </div>
+
+      <div class="note-card">
+        <h3>Tips for Effective Note Taking</h3>
+        <p>
+          - Use headings and bullet points to organize information.<br>
+          - Highlight key ideas and important facts.<br>
+          - Review your notes regularly to reinforce learning.<br>
+          - Combine text with diagrams or mind maps for better understanding.<br>
+          - Keep notes concise and clear for quick reference.
+        </p>
+      </div>
+
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Smart Notes | Designed with ❤️</p>
+  </footer>
+
+</body>
+</html>
